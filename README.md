@@ -18,11 +18,11 @@ A small agent-based tweet generator that uses the `openai-agents` package to pro
 1. Create and activate a virtual environment (optional but recommended):
 
 ```bash
-conda create -n factchecker python=3.12
+conda create -n tweetbot python=3.12
 ```
 Activate it:
 ```bash
-conda activate factchecker
+conda activate tweetbot
 ```
 
 2. Install dependencies:
